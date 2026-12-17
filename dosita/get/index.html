@@ -1,0 +1,13 @@
+<!doctype html><html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Dosita</title><link rel="stylesheet" href="/style.css"><style>:root{--c:#0F766E}.btn{display:inline-block;background:var(--c);color:#fff;padding:14px 24px;border-radius:30px;text-decoration:none;font-weight:700;margin:8px 4px 0 0}</style>
+<script>
+var ua=navigator.userAgent, ios="https://apps.apple.com/app/id6848208957", android="";
+if(/iPhone|iPad|iPod|Macintosh/.test(ua)&&ios)location.replace(ios);
+else if(/Android/.test(ua)&&android)location.replace(android);
+</script></head><body><main>
+<header><div class="dot"></div><b>Dosita</b></header><div id="c"></div>
+<script>
+var T={"en": {"h": "Get Dosita", "note": "Available for iPhone.", "btns": "<a class=\"btn\" href=\"https://apps.apple.com/app/id6848208957\">Download on the App Store</a>"}, "es": {"h": "Descarga Dosita", "note": "Disponible para iPhone.", "btns": "<a class=\"btn\" href=\"https://apps.apple.com/app/id6848208957\">Descargar en la App Store</a>"}, "pt": {"h": "Baixe o Dosita", "note": "Disponível para iPhone.", "btns": "<a class=\"btn\" href=\"https://apps.apple.com/app/id6848208957\">Baixar na App Store</a>"}, "de": {"h": "Hol dir Dosita", "note": "Für das iPhone verfügbar.", "btns": "<a class=\"btn\" href=\"https://apps.apple.com/app/id6848208957\">Im App Store laden</a>"}}, l=(navigator.language||'en').slice(0,2); if(!T[l])l='en';
+document.getElementById('c').innerHTML='<h1>'+T[l].h+'</h1><p>'+T[l].note+'</p><p>'+T[l].btns+'</p>';
+</script>
+<footer><a href="/dosita/support/">Support</a> · <a href="/dosita/privacy/">Privacy</a></footer></main></body></html>
