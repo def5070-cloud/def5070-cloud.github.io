@@ -1,0 +1,13 @@
+Restaurant places in this folder (orderwise/places)
+
+Source: Overture Maps Foundation, overturemaps.org, places theme. The release date is in index.json ("v").
+The places come from these datasets, under these licenses:
+- Meta and Microsoft: Community Data License Agreement - Permissive - Version 2.0 (CDLA-Permissive-2.0.txt)
+- Foursquare Open Source Places, Copyright Foursquare Labs, Inc.: Apache License 2.0 (Apache-2.0.txt)
+- AllThePlaces, alltheplaces.xyz: CC0 1.0 (public domain)
+
+Changed by us: we kept only places to eat in the United States and Puerto Rico; removed closed places,
+duplicates, stores and entries with little information; shortened some names; grouped the places by the
+kind of food they serve; rounded the coordinates; and split the list into map squares.
+
+The data is provided "as is", without warranties of any kind. Restaurant names belong to their owners.
